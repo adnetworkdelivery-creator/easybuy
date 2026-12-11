@@ -1,0 +1,10 @@
+{
+  "name": "easy-buy-finance",
+  "private": true,
+  "type": "module",
+  "description": "Easy Buy finance module, built in stages before it is merged into the main Easy Buy code.",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "test": "node --no-warnings=ExperimentalWarning --test \"tests/finance/*.test.js\""
+  }
+}
